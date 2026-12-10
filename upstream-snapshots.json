@@ -1,0 +1,67 @@
+{
+  "assembled_on": "2026-12-10",
+  "base_version": "3.1.1",
+  "base_entry_sha256": "130aa21dad54749c87a4ae3d346132f7358a07e0dcded63f785244ebc3b4785a",
+  "references": [
+    {
+      "name": "humanizer",
+      "url": "https://github.com/blader/humanizer/blob/main/SKILL.md",
+      "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+      "usage": "adapted editorial ideas; original MIT notice retained"
+    },
+    {
+      "name": "humanizer-zh",
+      "url": "https://github.com/op7418/Humanizer-zh/blob/main/SKILL.md",
+      "commit": "f4518a8eab97b8bfebc66a89d34320a89bef6930",
+      "usage": "adapted editorial ideas; original MIT notice retained"
+    },
+    {
+      "name": "stop-slop",
+      "url": "https://github.com/hardikpandya/stop-slop/blob/main/SKILL.md",
+      "commit": "8da1f030185bdfe8471220585162991eaeb970e9",
+      "usage": "adapted editorial ideas; original MIT notice retained"
+    },
+    {
+      "name": "no-ai-slop",
+      "url": "https://github.com/petergyang/no-ai-slop/blob/main/skills/no-ai-slop/SKILL.md",
+      "commit": "000650b156983f5159695b441477f4e63b25dc85",
+      "usage": "adapted editorial ideas; original MIT notice retained"
+    },
+    {
+      "name": "unslop",
+      "url": "https://github.com/cursor/plugins/blob/main/pstack/skills/unslop/SKILL.md",
+      "commit": "cdc384e8db8b16cd19717e2d12ed5597c10eaeeb",
+      "usage": "design comparison only; no licensed content included"
+    },
+    {
+      "name": "avoid-ai-writing",
+      "url": "https://github.com/conorbronsdon/avoid-ai-writing/blob/main/SKILL.md",
+      "commit": "8a588e8bbe310d9efa57002c861068df9924babf",
+      "usage": "adapted editorial ideas; original MIT notice retained"
+    },
+    {
+      "name": "writing-shape",
+      "url": "https://github.com/mattpocock/skills/blob/main/skills/in-progress/writing-shape/SKILL.md",
+      "commit": "9169c92c5e536f285f006f878095963b4afc675e",
+      "usage": "adapted editorial ideas; original MIT notice retained"
+    },
+    {
+      "name": "sepia",
+      "url": "https://github.com/Nanako0129/sepia/blob/main/skills/sepia/SKILL.md",
+      "commit": "c2d7c3d47bd5e4ab6bde0bcf78edd8a02526ef37",
+      "usage": "adapted editorial ideas; original MIT notice retained"
+    },
+    {
+      "name": "shuorenhua",
+      "url": "https://github.com/MrGeDiao/shuorenhua/blob/main/skills/shuorenhua/SKILL.md",
+      "commit": "4eb81b4c0b74fbfe3017ab6b471d200022bf4c82",
+      "usage": "adapted editorial ideas; original MIT notice retained"
+    },
+    {
+      "name": "writing-dna-skill",
+      "url": "https://github.com/larashero3-dotcom/writing-dna-skill/blob/main/SKILL.md",
+      "commit": "1335568bfd1141fc8447caaa812e6119e2d2fbbf",
+      "usage": "design comparison only; no licensed content included"
+    }
+  ]
+}
