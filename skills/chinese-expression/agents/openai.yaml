@@ -1,0 +1,4 @@
+interface:
+  display_name: "语言表达"
+  short_description: "中文写作、润色与检查默认由单 agent 完成，明确要求严格校验模式时启用子 agent"
+  default_prompt: "请使用 $chinese-expression，由你完成写作、修复与检查，在同一工作稿上保留原意、依据边界与作者风格。"
